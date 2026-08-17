@@ -1,0 +1,140 @@
+body{
+    background-color: rgb(233, 238, 238);
+}
+.heading{
+    background-color: rgb(67, 67, 114);
+    color:white;
+    padding-top:2px;
+    padding-bottom: 2px;
+    font-size: large;
+    padding-left: 2px;
+}
+
+label{
+    display:block;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+select{
+    padding: 2px;
+    border: 1.5px solid black;
+    border-radius: 8px;
+    width:35%;
+}
+
+
+.nametext{
+    display: flex;
+}
+
+.name input{
+    width:70%;
+    border: 1.5px solid black;
+    border-radius: 4px;
+    padding-top:2px;
+    padding-bottom: 2px;
+}
+
+.name{
+    flex:1;
+}
+
+.box2{
+    display: flex;
+}
+
+.gender input{
+    width:70%;
+    border: 1.5px solid black;
+    border-radius: 4px;
+    padding-top:2px;
+    padding-bottom: 2px;
+}
+
+.gender{
+    flex:1;
+}
+
+.gender select{
+    width:70%;
+}
+
+.standard{
+    display: flex;
+}
+
+.class input{
+    width:70%;
+    border: 1.5px solid black;
+    border-radius: 4px;
+    padding-top:2px;
+    padding-bottom: 2px;
+}
+
+.class{
+    flex:1;
+}
+
+.class select{
+    width:70%;
+}
+
+.emailbox{
+    display: flex;
+    align-items: flex-end;
+}
+
+.email input{
+    width:70%;
+    border: 1.5px solid black;
+    border-radius: 4px;
+    padding-top:2px;
+    padding-bottom: 2px;
+}
+
+.email{
+    flex:0.5;
+}
+
+
+
+#leaderlabel{
+    display: inline;
+}
+
+.leaderbox input{
+    position: relative;
+    top:3px;
+}
+
+textarea{
+    width:70%;
+    border: 1.5px solid black;
+    border-radius: 4px;
+}
+
+.guardian{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.guardian input{
+    width:35%;
+    border: 1.5px solid black;
+    border-radius: 4px;
+    padding-top:2px;
+    padding-bottom: 2px;
+}
+
+button{
+    margin-top:25px;
+    margin-left: 5px;
+    background-color: aqua;
+    color:white;
+    padding: 5px 10px 5px 10px;
+    border: 1.5px solid black;
+    border-radius: 4px;
+}
+

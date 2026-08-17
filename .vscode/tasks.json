@@ -1,0 +1,48 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Project",
+            "type": "process",
+            "command": "mvn",
+            "args": [
+                "package"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Deploy WAR",
+            "type": "process",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "Copy-Item -Force \"target\\StudentApp.war\" \"C:\\Users\\azaan\\Downloads\\apache-tomcat-10.1.57\\apache-tomcat-10.1.57\\webapps\\StudentApp.war\""
+            ],
+            "problemMatcher": []
+        },
+        {
+    "label": "Start Tomcat",
+    "type": "process",
+    "command": "cmd",
+    "args": [
+        "/c",
+        "cd /d C:\\Users\\azaan\\Downloads\\apache-tomcat-10.1.57\\apache-tomcat-10.1.57\\bin && startup.bat"
+    ],
+    "problemMatcher": []
+},
+        {
+    "label": "Stop Tomcat",
+    "type": "process",
+    "command": "cmd",
+    "args": [
+        "/c",
+        "cd /d C:\\Users\\azaan\\Downloads\\apache-tomcat-10.1.57\\apache-tomcat-10.1.57\\bin && shutdown.bat"
+    ],
+    "problemMatcher": []
+}
+    ]
+}
